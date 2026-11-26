@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="M. Taskeen Ikhlas, AI Engineer at TensorFold: agentic AI, RAG and explainable ML">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b16"/>
+      <stop offset="0.6" stop-color="#091a24"/>
+      <stop offset="1" stop-color="#0c2a33"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#d9fbf6"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="glowTeal">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#9ff3e8" fill-opacity="0.07"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eyebrow { font: 700 14px 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 3px; fill: #5eead4; }
+      .name { font: 800 78px 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -2px; }
+      .sub { font: 500 24px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .meta { font: 500 16px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #7c8aa0; }
+      .lbl { font: 600 15px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #a7f3eb; }
+      .lbl-dim { font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #c4b5fd; fill-opacity: 0.8; }
+      .pulse { stroke: #ccfbf1; stroke-width: 3; stroke-linecap: round; fill: none; stroke-dasharray: 10 400; animation: run 3.2s linear infinite; }
+      .p2 { animation-delay: -0.8s; } .p3 { animation-delay: -1.6s; } .p4 { animation-delay: -2.4s; }
+      .loop { stroke: #c4b5fd; stroke-dasharray: 8 400; animation: run 4.8s linear infinite; }
+      .ring { animation: breathe 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .r2 { animation-delay: -0.8s; } .r3 { animation-delay: -1.6s; } .r4 { animation-delay: -2.4s; }
+      .float { animation: float 9s ease-in-out infinite alternate; }
+      @keyframes run { from { stroke-dashoffset: 410; } to { stroke-dashoffset: 0; } }
+      @keyframes breathe { 0%, 100% { opacity: 0.25; transform: scale(1); } 50% { opacity: 0.7; transform: scale(1.25); } }
+      @keyframes float { from { transform: translate(0, 0); } to { transform: translate(-40px, 18px); } }
+      @media (prefers-reduced-motion: reduce) { .pulse, .loop, .ring, .float { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#dots)"/>
+  <g class="float">
+    <circle cx="1010" cy="90" r="260" fill="url(#glowTeal)"/>
+    <circle cx="1180" cy="300" r="200" fill="url(#glowViolet)"/>
+  </g>
+  <circle cx="120" cy="330" r="220" fill="url(#glowTeal)" opacity="0.5"/>
+
+  <!-- left: who -->
+  <g transform="translate(80 0)">
+    <rect x="0" y="66" width="336" height="34" rx="17" fill="#5eead4" fill-opacity="0.1" stroke="#5eead4" stroke-opacity="0.35"/>
+    <circle cx="20" cy="83" r="5" fill="#5eead4" filter="url(#soft)"/>
+    <text class="eyebrow" x="36" y="88">AI ENGINEER · TENSORFOLD</text>
+    <text class="name" x="-4" y="184" fill="url(#ink)">M. Taskeen Ikhlas</text>
+    <text class="sub" x="0" y="230">Agentic AI · RAG · Explainable ML · Full-stack</text>
+    <text class="meta" x="0" y="272">BS Computer Science, FAST NUCES ’26  ·  Pakistan</text>
+  </g>
+
+  <!-- right: an agent pipeline, and the evaluation that sends work back -->
+  <g transform="translate(0 6)">
+    <path id="e1" d="M820 168 C 860 168, 880 104, 930 104" stroke="url(#edge)" stroke-width="2" fill="none"/>
+    <path id="e2" d="M820 168 C 860 168, 880 232, 930 232" stroke="url(#edge)" stroke-width="2" fill="none"/>
+    <path id="e3" d="M930 104 C 990 104, 1000 168, 1060 168" stroke="url(#edge)" stroke-width="2" fill="none"/>
+    <path id="e4" d="M930 232 C 990 232, 1000 168, 1060 168" stroke="url(#edge)" stroke-width="2" fill="none"/>
+    <path d="M1060 168 H 1180" stroke="#5eead4" stroke-opacity="0.4" stroke-width="2" fill="none"/>
+    <path d="M1180 168 C 1180 290, 960 300, 936 244" stroke="#c4b5fd" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 6" fill="none"/>
+
+    <path class="pulse" d="M820 168 C 860 168, 880 104, 930 104"/>
+    <path class="pulse p2" d="M820 168 C 860 168, 880 232, 930 232"/>
+    <path class="pulse p3" d="M930 104 C 990 104, 1000 168, 1060 168"/>
+    <path class="pulse p4" d="M930 232 C 990 232, 1000 168, 1060 168"/>
+    <path class="pulse p2" d="M1060 168 H 1180"/>
+    <path class="pulse loop" d="M1180 168 C 1180 290, 960 300, 936 244"/>
+
+    <g fill="none" stroke="#5eead4">
+      <circle class="ring" cx="820" cy="168" r="17"/>
+      <circle class="ring r2" cx="930" cy="104" r="17"/>
+      <circle class="ring r3" cx="930" cy="232" r="17"/>
+      <circle class="ring r4" cx="1060" cy="168" r="17"/>
+      <circle class="ring" cx="1180" cy="168" r="21" stroke="#c4b5fd"/>
+    </g>
+    <g fill="#5eead4" filter="url(#soft)">
+      <circle cx="820" cy="168" r="7"/>
+      <circle cx="930" cy="104" r="7"/>
+      <circle cx="930" cy="232" r="7"/>
+      <circle cx="1060" cy="168" r="7"/>
+      <circle cx="1180" cy="168" r="9" fill="#ddd6fe"/>
+    </g>
+
+    <text class="lbl" x="820" y="212" text-anchor="middle">query</text>
+    <text class="lbl" x="930" y="76" text-anchor="middle">retrieve</text>
+    <text class="lbl" x="930" y="274" text-anchor="middle">plan</text>
+    <text class="lbl" x="1060" y="140" text-anchor="middle">act</text>
+    <text class="lbl" x="1180" y="134" text-anchor="middle" fill="#ddd6fe">evaluate</text>
+    <text class="lbl-dim" x="1074" y="306" text-anchor="middle">retry until it holds up</text>
+  </g>
+</svg>
