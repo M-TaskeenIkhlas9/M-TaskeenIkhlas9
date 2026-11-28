@@ -112,6 +112,7 @@ Multi-tenant invoicing for chartered accountants, from sale to tax report.
 
 <br>
 
+- **[Ava, voice AI patient registration](https://github.com/M-TaskeenIkhlas9/Ai-voice-agent)**: call a real phone number and an AI intake coordinator registers you, checks each field, reads it back and saves it to Postgres
 - **[Furor Sports](https://github.com/M-TaskeenIkhlas9/furorsports)**: production e-commerce with product variants and WhatsApp ordering
 - **[Manager Dashboard](https://github.com/M-TaskeenIkhlas9/Manager-Dashboard)**: client and bot management with browser speech recognition, no paid APIs
 - **Process Monitoring Tool**: a syscall monitor built on `ptrace()`, in the spirit of `strace`
